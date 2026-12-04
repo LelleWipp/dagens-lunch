@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T11:43:45+01:00",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T18:28:28+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -374,9 +374,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Rimmad oxbringa",
-          "desc": "Senapssås, palsternacka och savoykål",
-          "kind": "other",
+          "name": "Bakad karré",
+          "desc": "Chorizo, paprika, fänkål och honungscrème",
+          "kind": "meat",
           "price": 175
         },
         {
@@ -604,14 +604,14 @@
           "price": 185
         },
         {
-          "name": "Kalvfärsbiffar",
-          "desc": "Kantarellsås, lingon, pressgurka och potatispuré",
+          "name": "Späckad kalkonfilé",
+          "desc": "Salviapotatis, äpple, morot, gulbetor och apelsinsås",
           "kind": "meat",
           "price": 125
         },
         {
-          "name": "Stekt torskfilé",
-          "desc": "Potatispuré, grönsaker, vitvinssås och citron",
+          "name": "Grillad tonfisk",
+          "desc": "Risotto, ruccola, citron och aioli",
           "kind": "fish",
           "price": 145
         },
@@ -628,15 +628,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Spaghetti Carbonara",
-          "desc": "Klassiker från Rom med guanciale, pecorino-ost och ägg",
-          "kind": "meat",
+          "name": "Cannelloni",
+          "desc": "Gratinerade pastarullar, fyllda med ricotta och spenat",
+          "kind": "other",
           "price": 129
         },
         {
-          "name": "Pasta all´Arrabiata",
-          "desc": "Färsk hemmagjord pasta med tomatsås, vitlök, chili och olivolja",
-          "kind": "other",
+          "name": "Pasta alle Vongole",
+          "desc": "Spaghetti med hjärtmusslor, gula körsbärstomater",
+          "kind": "fish",
           "price": 129
         },
         {
@@ -731,9 +731,19 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Oxtartar",
-          "desc": "Rotselleri, selleri, peppar",
-          "kind": "other"
+          "name": "Lax",
+          "desc": "Räka, nori, jalapeno",
+          "kind": "fish"
+        },
+        {
+          "name": "Svamp",
+          "desc": "Yoghurt, dill, liba",
+          "kind": "veg"
+        },
+        {
+          "name": "Tomat",
+          "desc": "Fänkål, vitböna, timjan",
+          "kind": "veg"
         }
       ],
       "source": "https://www.menydags.se/restaurang/saltimporten-canteen/lunch"
