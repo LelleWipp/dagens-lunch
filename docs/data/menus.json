@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T21:55:47+01:00",
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T00:44:03+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -277,84 +277,9 @@
       "source": "https://www.menydags.se/restaurang/osaka/lunch"
     },
     "ruths": {
-      "status": "today",
-      "dishes": [
-        {
-          "name": "Luques-oliver",
-          "desc": "Gröna oliver",
-          "kind": "other",
-          "price": 85
-        },
-        {
-          "name": "Saltrostade valenciamandlar",
-          "kind": "other",
-          "price": 55
-        },
-        {
-          "name": "Rosette de Lyon",
-          "desc": "Fransk salami",
-          "kind": "meat",
-          "price": 85
-        },
-        {
-          "name": "Bayonneskinka",
-          "desc": "Fransk lufttorkad skinka",
-          "kind": "meat",
-          "price": 145
-        },
-        {
-          "name": "Kycklingterrine",
-          "desc": "Bacon, aprikos & hasselnötter",
-          "kind": "meat",
-          "price": 155
-        },
-        {
-          "name": "Lardo & sardeller",
-          "desc": "Serveras på grillat bröd",
-          "kind": "fish",
-          "price": 125
-        },
-        {
-          "name": "Escarole- & endivsallad",
-          "desc": "Vinterrädisor, citrus, granatäpple, hasselnötter & castelrosso",
-          "kind": "other",
-          "price": 165
-        },
-        {
-          "name": "Valdostanasoppa",
-          "desc": "Savoykål & fontina",
-          "kind": "other",
-          "price": 155
-        },
-        {
-          "name": "Fransk majskyckling",
-          "desc": "Murklor, borettanelökar, pilaffris & dragon",
-          "kind": "meat",
-          "price": 185
-        },
-        {
-          "name": "Kallrökt lax",
-          "desc": "Fänkål, dill, kapris, crème fraîche & kokt potatis",
-          "kind": "fish",
-          "price": 295
-        },
-        {
-          "name": "Chokladkaka & vispad grädde",
-          "kind": "other",
-          "price": 95
-        },
-        {
-          "name": "Mandarinsorbet & söt vermouth",
-          "kind": "other",
-          "price": 95
-        },
-        {
-          "name": "Comtè",
-          "desc": "Lagrad fransk hårdost",
-          "kind": "other",
-          "price": 95
-        }
-      ],
+      "status": "none",
+      "dishes": [],
+      "note": "No menu published for today",
       "source": "https://www.menydags.se/restaurang/ruths/lunch"
     },
     "namu": {
@@ -450,9 +375,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Kalvfärslimpa",
-          "desc": "Spenat, tomatsås och rosmarinpotatis",
-          "kind": "meat",
+          "name": "Oxrullader",
+          "desc": "Gräddsås, gelé och ärtor",
+          "kind": "other",
           "price": 175
         },
         {
@@ -474,9 +399,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Kycklingschnitzel",
-          "desc": "Basmatiris, kålsallad, grillad pak choi, tonkatusås",
-          "kind": "meat"
+          "name": "Christmas Grill Lunch",
+          "kind": "other",
+          "price": 495
         },
         {
           "name": "Fiskgratäng",
@@ -668,14 +593,14 @@
           "price": 185
         },
         {
-          "name": "Bistros egna köttbullar",
-          "desc": "Potatispuré, gräddsås, lingon och pressgurka",
+          "name": "Wallenbergare",
+          "desc": "Skirat smör, potatispuré, gröna ärtor och lingon",
           "kind": "meat",
           "price": 125
         },
         {
-          "name": "Stekt sejrygg",
-          "desc": "Potatispuré, grönsaker, vitvinssås och citron",
+          "name": "Gravad lax",
+          "desc": "Dillstuvad potatis och hovmästarsås",
           "kind": "fish",
           "price": 145
         },
@@ -692,15 +617,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Spagetti Bolognese",
-          "desc": "Klassiker från Bologna med nötfärs",
-          "kind": "other",
+          "name": "Spaghetti Carbonara",
+          "desc": "Klassiker från Rom med guanciale, pecorino-ost och ägg",
+          "kind": "meat",
           "price": 129
         },
         {
-          "name": "Pasta Pesto",
-          "desc": "Färsk hemmagjord pasta med pesto, mozzarella och körsbärstomat",
-          "kind": "veg",
+          "name": "Pasta all´Arrabiata",
+          "desc": "Färsk hemmagjord pasta med tomatsås, vitlök, chili och olivolja",
+          "kind": "other",
           "price": 129
         },
         {
@@ -795,14 +720,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Slaktarbiff",
-          "desc": "Gremolata, purjolök och citron",
-          "kind": "meat"
-        },
-        {
-          "name": "Jordärtskocka",
-          "desc": "Valnöt, äpple och shitake",
-          "kind": "veg"
+          "name": "Oxtartar",
+          "desc": "Svamp, jordärtskocka och hårdost",
+          "kind": "other"
         }
       ],
       "source": "https://www.menydags.se/restaurang/saltimporten-canteen/lunch"
