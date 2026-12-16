@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T04:57:55+01:00",
+  "updated_at": "2026-12-16T20:09:53+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -277,9 +277,86 @@
       "source": "https://www.menydags.se/restaurang/osaka/lunch"
     },
     "ruths": {
-      "status": "none",
-      "dishes": [],
-      "note": "No menu published for today",
+      "status": "today",
+      "dishes": [
+        {
+          "name": "Luques-oliver",
+          "desc": "Gröna oliver",
+          "kind": "other",
+          "price": 85
+        },
+        {
+          "name": "Saltrostade valenciamandlar",
+          "kind": "other",
+          "price": 55
+        },
+        {
+          "name": "Rosette de lyon",
+          "desc": "Fransk salami",
+          "kind": "meat",
+          "price": 85
+        },
+        {
+          "name": "Bayonneskinka",
+          "desc": "Fransk lufttorkad skinka",
+          "kind": "meat",
+          "price": 145
+        },
+        {
+          "name": "Kycklingterrine",
+          "desc": "Bacon, aprikos & hasselnötter",
+          "kind": "meat",
+          "price": 165
+        },
+        {
+          "name": "Lardo & sardeller",
+          "desc": "Grillat bröd",
+          "kind": "fish",
+          "price": 125
+        },
+        {
+          "name": "Raclette",
+          "desc": "Med savoykål, amandinepotatis & cornichons",
+          "kind": "other",
+          "price": 185
+        },
+        {
+          "name": "Radicchiosallad",
+          "desc": "Mandariner, granatäpple, dadlar, hasselnötter & pecorino di forenza",
+          "kind": "other",
+          "price": 175
+        },
+        {
+          "name": "Konfiterad anka",
+          "desc": "Bräserad rödkål, fikon, ingefära & castellucciolinser",
+          "kind": "meat",
+          "price": 185
+        },
+        {
+          "name": "Kallrökt lertallrikasill",
+          "desc": "Purjolök, kapris, dill, citron, brynt smör & kokt potatis",
+          "kind": "other",
+          "price": 185
+        },
+        {
+          "name": "Chokladkaka",
+          "desc": "Med vispad grädde",
+          "kind": "other",
+          "price": 95
+        },
+        {
+          "name": "Mandarinsorbet",
+          "desc": "Serveras med söt vermouth",
+          "kind": "other",
+          "price": 95
+        },
+        {
+          "name": "Comté",
+          "desc": "Lagrad fransk hårdost",
+          "kind": "veg",
+          "price": 95
+        }
+      ],
       "source": "https://www.menydags.se/restaurang/ruths/lunch"
     },
     "namu": {
