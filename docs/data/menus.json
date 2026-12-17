@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T20:09:53+01:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T16:24:59+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -281,7 +281,6 @@
       "dishes": [
         {
           "name": "Luques-oliver",
-          "desc": "Gröna oliver",
           "kind": "other",
           "price": 85
         },
@@ -298,7 +297,6 @@
         },
         {
           "name": "Bayonneskinka",
-          "desc": "Fransk lufttorkad skinka",
           "kind": "meat",
           "price": 145
         },
@@ -309,8 +307,7 @@
           "price": 165
         },
         {
-          "name": "Lardo & sardeller",
-          "desc": "Grillat bröd",
+          "name": "Lardo & sardeller på grillat bröd",
           "kind": "fish",
           "price": 125
         },
@@ -327,8 +324,14 @@
           "price": 175
         },
         {
+          "name": "Potatis-& purjolökssoppa",
+          "desc": "Marinerade musslor & fänkålspollen",
+          "kind": "fish",
+          "price": 165
+        },
+        {
           "name": "Konfiterad anka",
-          "desc": "Bräserad rödkål, fikon, ingefära & castellucciolinser",
+          "desc": "Med bräserad rödkål, fikon, ingefära & castellucciolinser",
           "kind": "meat",
           "price": 185
         },
@@ -339,21 +342,19 @@
           "price": 185
         },
         {
-          "name": "Chokladkaka",
-          "desc": "Med vispad grädde",
+          "name": "Chokladkaka & vispad grädde",
           "kind": "other",
           "price": 95
         },
         {
-          "name": "Mandarinsorbet",
-          "desc": "Serveras med söt vermouth",
+          "name": "Mandarinsorbet & söt vermouth",
           "kind": "other",
           "price": 95
         },
         {
-          "name": "Comté",
+          "name": "Comtè",
           "desc": "Lagrad fransk hårdost",
-          "kind": "veg",
+          "kind": "other",
           "price": 95
         }
       ],
@@ -452,8 +453,8 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Kycklingbröst",
-          "desc": "Apelsinsås, rostade morötter och coleslaw",
+          "name": "Lammfärsbiff",
+          "desc": "Basilika, ratatouille och potatisgratäng",
           "kind": "meat",
           "price": 175
         },
@@ -488,9 +489,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Wallenbergare",
-          "desc": "Potatispuré, rårörda lingon, brynt smör, lökfrästa ärtor",
-          "kind": "meat"
+          "name": "Christmas Grill Lunch",
+          "kind": "other",
+          "price": 495
         },
         {
           "name": "Veckans fisk",
@@ -682,14 +683,14 @@
           "price": 185
         },
         {
-          "name": "Stekt fläsk",
-          "desc": "Kokt potatis, löksås och lingon",
+          "name": "Bistros egna köttbullar",
+          "desc": "Potatispuré, gräddsås, lingon och pressgurka",
           "kind": "meat",
           "price": 125
         },
         {
-          "name": "Gravad lax",
-          "desc": "Dillstuvad potatis och hovmästarsås",
+          "name": "Grillad tonfisk",
+          "desc": "Risotto, ruccola, citron och aioli",
           "kind": "fish",
           "price": 145
         },
@@ -706,15 +707,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Pasta all´Amatriciana",
-          "desc": "Färsk hemmagjord pasta med tomatsås, guanciale och pecorino-ost",
+          "name": "Spaghetti Carbonara",
+          "desc": "Klassiker från Rom med guanciale, pecorino-ost och ägg",
           "kind": "meat",
           "price": 129
         },
         {
-          "name": "Pasta con Carciofi",
-          "desc": "Färsk hemmagjord pasta med kronärtskocka i ostsås av taleggio och parmesan",
-          "kind": "veg",
+          "name": "Pasta all´Arrabiata",
+          "desc": "Färsk hemmagjord pasta med tomatsås, vitlök, chili och olivolja",
+          "kind": "other",
           "price": 129
         },
         {
@@ -809,9 +810,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Kyckling",
-          "desc": "Gröncurry / Kokos / Lime",
-          "kind": "meat"
+          "name": "Oxtartar",
+          "desc": "Kikärta / Yoghurt / Spiskummin",
+          "kind": "other"
         },
         {
           "name": "Rödcurry",
