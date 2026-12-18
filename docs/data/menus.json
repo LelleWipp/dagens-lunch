@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T16:24:59+01:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T16:24:25+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -281,6 +281,7 @@
       "dishes": [
         {
           "name": "Luques-oliver",
+          "desc": "Gröna franska oliver",
           "kind": "other",
           "price": 85
         },
@@ -297,6 +298,7 @@
         },
         {
           "name": "Bayonneskinka",
+          "desc": "Fransk lufttorkad skinka",
           "kind": "meat",
           "price": 145
         },
@@ -307,7 +309,8 @@
           "price": 165
         },
         {
-          "name": "Lardo & sardeller på grillat bröd",
+          "name": "Lardo & sardeller",
+          "desc": "Serveras på grillat bröd",
           "kind": "fish",
           "price": 125
         },
@@ -319,12 +322,12 @@
         },
         {
           "name": "Radicchiosallad",
-          "desc": "Mandariner, granatäpple, dadlar, hasselnötter & pecorino di forenza",
+          "desc": "Päron, sultanrussin, valnötter & blå kornblomst",
           "kind": "other",
           "price": 175
         },
         {
-          "name": "Potatis-& purjolökssoppa",
+          "name": "Potatis- & purjolökssoppa",
           "desc": "Marinerade musslor & fänkålspollen",
           "kind": "fish",
           "price": 165
@@ -336,18 +339,20 @@
           "price": 185
         },
         {
-          "name": "Kallrökt lertallrikasill",
-          "desc": "Purjolök, kapris, dill, citron, brynt smör & kokt potatis",
-          "kind": "other",
-          "price": 185
+          "name": "Regnbågsöring",
+          "desc": "Potatis & purjolök bakad med sardeller & vermouth",
+          "kind": "fish",
+          "price": 295
         },
         {
           "name": "Chokladkaka & vispad grädde",
+          "desc": "Klassisk dessert",
           "kind": "other",
           "price": 95
         },
         {
           "name": "Mandarinsorbet & söt vermouth",
+          "desc": "Sorbetdessert",
           "kind": "other",
           "price": 95
         },
@@ -453,9 +458,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Lammfärsbiff",
-          "desc": "Basilika, ratatouille och potatisgratäng",
-          "kind": "meat",
+          "name": "Porchetta",
+          "desc": "Svartkål, paprikasås och potatismos",
+          "kind": "other",
           "price": 175
         },
         {
@@ -683,8 +688,8 @@
           "price": 185
         },
         {
-          "name": "Bistros egna köttbullar",
-          "desc": "Potatispuré, gräddsås, lingon och pressgurka",
+          "name": "Kycklingschnitzel",
+          "desc": "Örtsmör, skysås, ärter och pommes",
           "kind": "meat",
           "price": 125
         },
@@ -707,15 +712,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Spaghetti Carbonara",
-          "desc": "Klassiker från Rom med guanciale, pecorino-ost och ägg",
-          "kind": "meat",
+          "name": "Cannelloni",
+          "desc": "Gratinerade pastarullar, fyllda med ricotta och spenat",
+          "kind": "other",
           "price": 129
         },
         {
-          "name": "Pasta all´Arrabiata",
-          "desc": "Färsk hemmagjord pasta med tomatsås, vitlök, chili och olivolja",
-          "kind": "other",
+          "name": "Pasta alle Vongole",
+          "desc": "Spaghetti med hjärtmusslor, gula körsbärstomater",
+          "kind": "fish",
           "price": 129
         },
         {
@@ -810,9 +815,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Oxtartar",
-          "desc": "Kikärta / Yoghurt / Spiskummin",
-          "kind": "other"
+          "name": "Smörrebröd",
+          "desc": "Gravlax / Hovmästarsås / Dill",
+          "kind": "fish"
         },
         {
           "name": "Rödcurry",
