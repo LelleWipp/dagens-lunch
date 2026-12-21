@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T16:24:25+01:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T19:15:36+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -281,7 +281,6 @@
       "dishes": [
         {
           "name": "Luques-oliver",
-          "desc": "Gröna franska oliver",
           "kind": "other",
           "price": 85
         },
@@ -298,7 +297,6 @@
         },
         {
           "name": "Bayonneskinka",
-          "desc": "Fransk lufttorkad skinka",
           "kind": "meat",
           "price": 145
         },
@@ -309,8 +307,7 @@
           "price": 165
         },
         {
-          "name": "Lardo & sardeller",
-          "desc": "Serveras på grillat bröd",
+          "name": "En burk sardeller i smör & grillat bröd",
           "kind": "fish",
           "price": 125
         },
@@ -322,20 +319,14 @@
         },
         {
           "name": "Radicchiosallad",
-          "desc": "Päron, sultanrussin, valnötter & blå kornblomst",
+          "desc": "Mandariner, granatäpple, dadlar, hasselnötter & pecorino di forenza",
           "kind": "other",
           "price": 175
         },
         {
-          "name": "Potatis- & purjolökssoppa",
-          "desc": "Marinerade musslor & fänkålspollen",
-          "kind": "fish",
-          "price": 165
-        },
-        {
-          "name": "Konfiterad anka",
-          "desc": "Med bräserad rödkål, fikon, ingefära & castellucciolinser",
-          "kind": "meat",
+          "name": "Munkasvinskotlett",
+          "desc": "bräserad rödkål, fikon, ingefära & castellucciolinser",
+          "kind": "other",
           "price": 185
         },
         {
@@ -346,13 +337,11 @@
         },
         {
           "name": "Chokladkaka & vispad grädde",
-          "desc": "Klassisk dessert",
           "kind": "other",
           "price": 95
         },
         {
           "name": "Mandarinsorbet & söt vermouth",
-          "desc": "Sorbetdessert",
           "kind": "other",
           "price": 95
         },
@@ -366,112 +355,34 @@
       "source": "https://www.menydags.se/restaurang/ruths/lunch"
     },
     "namu": {
-      "status": "today",
-      "dishes": [
-        {
-          "name": "Gua Bao",
-          "desc": "Två hembakade ångade bröd, grillat sidfläsk från Eslöv, hoisin, Namu hotsauce, gurka och koriander. Serveras med en sallad på sesam, yuzu & grönt äpple",
-          "kind": "meat",
-          "price": 190
-        },
-        {
-          "name": "Veckans special",
-          "desc": "Sotad ASC-Lax från Färöarna, marinerad 24h i misozuke, smörsås, vitlök, ångad pakchoy, ris från Italien",
-          "kind": "fish",
-          "price": 179
-        },
-        {
-          "name": "Bibimbap med kyckling eller tofu",
-          "desc": "Bulgogi-kycklinglår eller friterad tofu från Marieholm, ris från Italien, picklade & marinerade grönsaker, Namu´s kimchi, Hyllehög - ägg 63°, bibimbapsås. -Äts bäst med sked",
-          "kind": "other"
-        },
-        {
-          "name": "Namulunch 3-rätters",
-          "desc": "Trerätters lunch; förrätt, varmrätt & dessert komponerat av vårt kök",
-          "kind": "other",
-          "price": 455
-        },
-        {
-          "name": "Ramyun",
-          "desc": "Buljong på rostad kyckling, färska nudlar från Nordic Noodles, Namu´s chiliolja, högrev med chili, knarkägg, grönt. (Lätt och ren \"shio style buljong\" utan MSG -Vi rekommenderar kimchi till",
-          "kind": "meat",
-          "price": 199
-        }
-      ],
+      "status": "none",
+      "dishes": [],
+      "note": "No menu published for today",
       "source": "https://www.menydags.se/restaurang/namu/lunch"
     },
     "mjs": {
-      "status": "today",
-      "dishes": [
-        {
-          "name": "Veggie of the Week",
-          "desc": "Fänkålskrokett, gremolata, citronyoghurt, fänkål, mangold, hasselnötter",
-          "kind": "veg",
-          "price": 160
-        },
-        {
-          "name": "Fish of the Week",
-          "desc": "Vitvinsbakad kolja, vita bönor, tomat, blomkål, blekselleri",
-          "kind": "fish",
-          "price": 170
-        },
-        {
-          "name": "Meat of the Week",
-          "desc": "Grillad karré, Chipotle, Poblanosalsa, örtrostad potatis, padrones",
-          "kind": "meat",
-          "price": 170
-        },
-        {
-          "name": "Salad",
-          "desc": "Tahinidressade blad, päron, fetaost, valnöt, picklad tomat",
-          "kind": "other",
-          "price": 155
-        },
-        {
-          "name": "Beef Tartar (mid sized)",
-          "desc": "Mojo rojo, pangritata , spenat, silverlök och gräslök",
-          "kind": "meat",
-          "price": 155
-        },
-        {
-          "name": "Cabbage (mid sized)",
-          "desc": "Valencia-mandlar, getost, harissa, oregano",
-          "kind": "other",
-          "price": 145
-        },
-        {
-          "name": "Schnitzel",
-          "desc": "Fråga din servitör om dagens tillbehör",
-          "kind": "meat",
-          "price": 185
-        },
-        {
-          "name": "Chocolate cremeux",
-          "desc": "Olive oil, sea salt",
-          "kind": "other",
-          "price": 65
-        }
-      ],
+      "status": "error",
+      "dishes": [],
       "source": "https://www.menydags.se/restaurang/mjs/lunch"
     },
     "sture": {
       "status": "today",
       "dishes": [
         {
-          "name": "Porchetta",
-          "desc": "Svartkål, paprikasås och potatismos",
-          "kind": "other",
+          "name": "Bakad högrev",
+          "desc": "Chuckroll, med chilicrème, hjärtsallad och gremolata",
+          "kind": "meat",
           "price": 175
         },
         {
-          "name": "Sejrygg",
-          "desc": "Spenat, hummermajonnäs och potatismos",
+          "name": "Stekt sill",
+          "desc": "Serveras med lingon, smör och potatismos",
           "kind": "fish",
-          "price": 285
+          "price": 240
         },
         {
-          "name": "Ost- och grönkålspaj",
-          "desc": "Serveras med valnötssallad",
+          "name": "Lasagne",
+          "desc": "Ratatouille, spenat och basilika",
           "kind": "veg",
           "price": 195
         },
@@ -491,50 +402,8 @@
       "source": "https://www.menydags.se/restaurang/brasserie-sture-1912/lunch"
     },
     "kol": {
-      "status": "today",
-      "dishes": [
-        {
-          "name": "Christmas Grill Lunch",
-          "kind": "other",
-          "price": 495
-        },
-        {
-          "name": "Veckans fisk",
-          "desc": "Grillad lax, citroncréme, örtslungad potatis, broccoli, rostad blomkål",
-          "kind": "fish",
-          "price": 185
-        },
-        {
-          "name": "Grilloumiburgare",
-          "desc": "Pommes frites, romescosås, aioli",
-          "kind": "veg",
-          "price": 155
-        },
-        {
-          "name": "Charred Carpaccio",
-          "desc": "Tryffelcréme, parmesan, ruccola, marconamandlar",
-          "kind": "meat",
-          "price": 145
-        },
-        {
-          "name": "Sirloin",
-          "desc": "Hängmörad ryggbiff från vår egen mörningskyl (21 dgr), pommes frites, bearnaisesås",
-          "kind": "meat",
-          "price": 345
-        },
-        {
-          "name": "Grilled Burger",
-          "desc": "Högrev 90%, rökt sidfläsk 10%, cheddarost, majonnäs, bbq sås, pommes frites, baconaioli",
-          "kind": "meat",
-          "price": 210
-        },
-        {
-          "name": "Tuna",
-          "desc": "Grillad tonfisksallad, chili- & sesamdressing",
-          "kind": "fish",
-          "price": 225
-        }
-      ],
+      "status": "error",
+      "dishes": [],
       "source": "https://www.menydags.se/restaurang/kol-cocktails-malmo/lunch"
     },
     "spoonery": {
@@ -688,16 +557,16 @@
           "price": 185
         },
         {
-          "name": "Kycklingschnitzel",
-          "desc": "Örtsmör, skysås, ärter och pommes",
+          "name": "Pannbiff",
+          "desc": "Lök, kokt potatis , lingon och skysås",
           "kind": "meat",
           "price": 125
         },
         {
-          "name": "Grillad tonfisk",
-          "desc": "Risotto, ruccola, citron och aioli",
+          "name": "Grillad laxfilé",
+          "desc": "Kokt potatis, primörer, citron och hovmästarsås",
           "kind": "fish",
-          "price": 145
+          "price": 143
         },
         {
           "name": "Saffransrisotto",
@@ -712,15 +581,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Cannelloni",
-          "desc": "Gratinerade pastarullar, fyllda med ricotta och spenat",
-          "kind": "other",
+          "name": "Lasagne bolognese tradizionale",
+          "desc": "Klassisk italiensk lasagne med köttfärssås enligt traditionellt recept från Bologna",
+          "kind": "meat",
           "price": 129
         },
         {
-          "name": "Pasta alle Vongole",
-          "desc": "Spaghetti med hjärtmusslor, gula körsbärstomater",
-          "kind": "fish",
+          "name": "Pasta con porcini",
+          "desc": "Färsk hemmagjord pasta med karljohansvamp, tryffel och parmesansås",
+          "kind": "veg",
           "price": 129
         },
         {
@@ -812,19 +681,8 @@
       "source": "https://www.instagram.com/eddamalmo"
     },
     "saltimporten-canteen": {
-      "status": "today",
-      "dishes": [
-        {
-          "name": "Smörrebröd",
-          "desc": "Gravlax / Hovmästarsås / Dill",
-          "kind": "fish"
-        },
-        {
-          "name": "Rödcurry",
-          "desc": "Kokos / Sojaböna / Rättika",
-          "kind": "veg"
-        }
-      ],
+      "status": "error",
+      "dishes": [],
       "source": "https://www.menydags.se/restaurang/saltimporten-canteen/lunch"
     }
   }
