@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T19:15:36+01:00",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T17:14:27+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -281,11 +281,13 @@
       "dishes": [
         {
           "name": "Luques-oliver",
+          "desc": "Gröna franska oliver",
           "kind": "other",
           "price": 85
         },
         {
           "name": "Saltrostade valenciamandlar",
+          "desc": "Saltrostade mandlar",
           "kind": "other",
           "price": 55
         },
@@ -297,6 +299,7 @@
         },
         {
           "name": "Bayonneskinka",
+          "desc": "Lufttorkad fransk skinka",
           "kind": "meat",
           "price": 145
         },
@@ -307,25 +310,26 @@
           "price": 165
         },
         {
-          "name": "En burk sardeller i smör & grillat bröd",
+          "name": "En burk sardeller",
+          "desc": "Med smör på grillat bröd",
           "kind": "fish",
           "price": 125
         },
         {
-          "name": "Raclette",
-          "desc": "Med savoykål, amandinepotatis & cornichons",
+          "name": "Bakad vacherin mont d’or",
+          "desc": "Serveras med grillat vörtbröd",
           "kind": "other",
-          "price": 185
+          "price": 295
         },
         {
           "name": "Radicchiosallad",
-          "desc": "Mandariner, granatäpple, dadlar, hasselnötter & pecorino di forenza",
+          "desc": "Blodapelsin, dadlar, granatäpple, hasselnötter & pecorino di forenza",
           "kind": "other",
           "price": 175
         },
         {
           "name": "Munkasvinskotlett",
-          "desc": "bräserad rödkål, fikon, ingefära & castellucciolinser",
+          "desc": "Savoykål, rotselleri, päron, valnötter & dragon",
           "kind": "other",
           "price": 185
         },
@@ -333,15 +337,17 @@
           "name": "Regnbågsöring",
           "desc": "Potatis & purjolök bakad med sardeller & vermouth",
           "kind": "fish",
-          "price": 295
+          "price": 275
         },
         {
-          "name": "Chokladkaka & vispad grädde",
+          "name": "Chokladkaka",
+          "desc": "Med vispad grädde",
           "kind": "other",
           "price": 95
         },
         {
-          "name": "Mandarinsorbet & söt vermouth",
+          "name": "Mandarinsorbet",
+          "desc": "Serveras med söt vermouth",
           "kind": "other",
           "price": 95
         },
@@ -355,9 +361,38 @@
       "source": "https://www.menydags.se/restaurang/ruths/lunch"
     },
     "namu": {
-      "status": "none",
-      "dishes": [],
-      "note": "No menu published for today",
+      "status": "today",
+      "dishes": [
+        {
+          "name": "Gua Bao",
+          "desc": "Två hembakade ångade bröd, grillat sidfläsk från Eslöv, hoisin, Namu hotsauce, gurka och koriander. Serveras med en sallad på sesam, yuzu & grönt äpple",
+          "kind": "meat",
+          "price": 190
+        },
+        {
+          "name": "Veckans special",
+          "desc": "Sotad ASC-Lax från Färöarna, marinerad 24h i misozuke, smörsås, vitlök, ångad pakchoy, ris från Italien",
+          "kind": "fish",
+          "price": 179
+        },
+        {
+          "name": "Bibimbap med kyckling eller tofu",
+          "desc": "Bulgogi-kycklinglår eller friterad tofu från Marieholm, ris från Italien, picklade & marinerade grönsaker, Namu´s kimchi, Hyllehög - ägg 63°, bibimbapsås. -Äts bäst med sked",
+          "kind": "other"
+        },
+        {
+          "name": "Namulunch 3-rätters",
+          "desc": "Trerätters lunch; förrätt, varmrätt & dessert komponerat av vårt kök",
+          "kind": "other",
+          "price": 455
+        },
+        {
+          "name": "Ramyun",
+          "desc": "Buljong på rostad kyckling, färska nudlar från Nordic Noodles, Namu´s chiliolja, högrev med chili, knarkägg, grönt. (Lätt och ren \"shio style buljong\" utan MSG -Vi rekommenderar kimchi till",
+          "kind": "meat",
+          "price": 199
+        }
+      ],
       "source": "https://www.menydags.se/restaurang/namu/lunch"
     },
     "mjs": {
@@ -369,9 +404,9 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Bakad högrev",
-          "desc": "Chuckroll, med chilicrème, hjärtsallad och gremolata",
-          "kind": "meat",
+          "name": "Tuppbröst",
+          "desc": "Gräddsås, plommon, ärtor och gelé",
+          "kind": "other",
           "price": 175
         },
         {
@@ -557,16 +592,16 @@
           "price": 185
         },
         {
-          "name": "Pannbiff",
-          "desc": "Lök, kokt potatis , lingon och skysås",
+          "name": "Bistros egna köttbullar",
+          "desc": "Potatispuré, gräddsås, lingon och pressgurka",
           "kind": "meat",
           "price": 125
         },
         {
-          "name": "Grillad laxfilé",
-          "desc": "Kokt potatis, primörer, citron och hovmästarsås",
+          "name": "Grillad tonfisk",
+          "desc": "Risotto, ruccola, citron och aioli",
           "kind": "fish",
-          "price": 143
+          "price": 155
         },
         {
           "name": "Saffransrisotto",
@@ -581,14 +616,14 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Lasagne bolognese tradizionale",
-          "desc": "Klassisk italiensk lasagne med köttfärssås enligt traditionellt recept från Bologna",
-          "kind": "meat",
+          "name": "Spagetti Bolognese",
+          "desc": "Klassiker från Bologna med nötfärs",
+          "kind": "other",
           "price": 129
         },
         {
-          "name": "Pasta con porcini",
-          "desc": "Färsk hemmagjord pasta med karljohansvamp, tryffel och parmesansås",
+          "name": "Pasta Pesto",
+          "desc": "Färsk hemmagjord pasta med pesto, mozzarella och körsbärstomat",
           "kind": "veg",
           "price": 129
         },
