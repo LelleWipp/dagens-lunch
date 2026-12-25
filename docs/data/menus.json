@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T16:57:20+01:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T17:00:18+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -277,9 +277,8 @@
       "source": "https://www.menydags.se/restaurang/osaka/lunch"
     },
     "ruths": {
-      "status": "none",
+      "status": "error",
       "dishes": [],
-      "note": "No menu published for today",
       "source": "https://www.menydags.se/restaurang/ruths/lunch"
     },
     "namu": {
@@ -489,15 +488,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Spaghetti Carbonara",
-          "desc": "Klassiker från Rom med guanciale, pecorino-ost och ägg",
-          "kind": "meat",
+          "name": "Cannelloni",
+          "desc": "Gratinerade pastarullar, fyllda med ricotta och spenat",
+          "kind": "other",
           "price": 129
         },
         {
-          "name": "Pasta all´Arrabiata",
-          "desc": "Färsk hemmagjord pasta med tomatsås, vitlök, chili och olivolja",
-          "kind": "other",
+          "name": "Pasta alle Vongole",
+          "desc": "Spaghetti med hjärtmusslor, gula körsbärstomater",
+          "kind": "fish",
           "price": 129
         },
         {
