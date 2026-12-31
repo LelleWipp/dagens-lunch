@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T19:27:41+01:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T17:48:56+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -322,21 +322,9 @@
       "source": "https://www.menydags.se/restaurang/mjs/lunch"
     },
     "sture": {
-      "status": "today",
-      "dishes": [
-        {
-          "name": "Isterband",
-          "desc": "Stuvad potatis, senap och rödbetor",
-          "kind": "meat",
-          "price": 245
-        },
-        {
-          "name": "Konfiterad fläsksida",
-          "desc": "Sherrysås, lök, oliver, grönkål och potatismos",
-          "kind": "meat",
-          "price": 260
-        }
-      ],
+      "status": "none",
+      "dishes": [],
+      "note": "No menu published for today",
       "source": "https://www.menydags.se/restaurang/brasserie-sture-1912/lunch"
     },
     "kol": {
@@ -489,28 +477,8 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Grillad kalvytterfilé",
-          "desc": "Pommes, primörer och choronsås",
-          "kind": "meat",
-          "price": 185
-        },
-        {
-          "name": "Kycklingschnitzel",
-          "desc": "Örtsmör, skysås, ärter och pommes",
-          "kind": "meat",
-          "price": 125
-        },
-        {
-          "name": "Pankopanerad torskfilé",
-          "desc": "Remouladsås och Pommes.",
-          "kind": "fish",
-          "price": 145
-        },
-        {
-          "name": "Saffransrisotto",
-          "desc": "Krämig saffransrisotto med svamp och ost",
-          "kind": "other",
-          "price": 135
+          "name": "Gott nytt år! Vi servera endast nyårsmeny. Vi öppnar kl.1200",
+          "kind": "other"
         }
       ],
       "source": "https://www.menydags.se/restaurang/bistro-royal/lunch"
@@ -519,15 +487,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Pasta all´Amatriciana",
-          "desc": "Färsk hemmagjord pasta med tomatsås, guanciale och pecorino-ost",
+          "name": "Spaghetti Carbonara",
+          "desc": "Klassiker från Rom med guanciale, pecorino-ost och ägg",
           "kind": "meat",
           "price": 129
         },
         {
-          "name": "Pasta con Carciofi",
-          "desc": "Färsk hemmagjord pasta med kronärtskocka i ostsås av taleggio och parmesan",
-          "kind": "veg",
+          "name": "Pasta all´Arrabiata",
+          "desc": "Färsk hemmagjord pasta med tomatsås, vitlök, chili och olivolja",
+          "kind": "other",
           "price": 129
         },
         {
