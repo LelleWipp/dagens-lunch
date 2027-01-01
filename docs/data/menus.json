@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T17:48:56+01:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T17:56:58+01:00",
   "office": {
     "name": "Consid",
     "address": "Stortorget 29, Malmö",
@@ -477,7 +477,7 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Gott nytt år! Vi servera endast nyårsmeny. Vi öppnar kl.1200",
+          "name": "Stängt",
           "kind": "other"
         }
       ],
@@ -487,15 +487,15 @@
       "status": "today",
       "dishes": [
         {
-          "name": "Spaghetti Carbonara",
-          "desc": "Klassiker från Rom med guanciale, pecorino-ost och ägg",
-          "kind": "meat",
+          "name": "Cannelloni",
+          "desc": "Gratinerade pastarullar, fyllda med ricotta och spenat",
+          "kind": "other",
           "price": 129
         },
         {
-          "name": "Pasta all´Arrabiata",
-          "desc": "Färsk hemmagjord pasta med tomatsås, vitlök, chili och olivolja",
-          "kind": "other",
+          "name": "Pasta alle Vongole",
+          "desc": "Spaghetti med hjärtmusslor, gula körsbärstomater",
+          "kind": "fish",
           "price": 129
         },
         {
